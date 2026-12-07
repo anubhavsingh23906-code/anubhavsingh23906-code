@@ -1,81 +1,69 @@
-<div align="center">
+&#x20;\<div align="center">
 
-# Hii 👋, i'm Anubhav
+# Hi 👋, I'm Anubhav Singh
 
-### AI/ML Developer • Python • Machine Learning • GenAI
+### AI/ML Developer | Python | Machine Learning | Generative AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+applications;Machine+Learning+%7C+NLP+%7C+GenAI;Python+%7C+FastAPI+%7C+PostgreSQL;Turning+real-world+problems+into+AI+solutions" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+AI-powered+applications;Exploring+Machine+Learning+%26+GenAI;PyTorch+%7C+FastAPI+%7C+Docker;Turning+ideas+into+real-world+solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Building+AI-powered+applications;Exploring+Machine+Learning+%26+GenAI;PyTorch+%7C+FastAPI+%7C+Docker;Turning+ideas+into+real-world+solutions)" />
 
-</div>
+**B.Tech CSE @ JSS Academy of Technical Education, Noida | JSS'29**
+
+\
+
+
+\</div>
 
 ---
 
-## 🐍 `profile.py`
+## 👨‍💻 About Me
 
-🔴 🟡 🟢 **profile.py**
+I'm a Computer Science undergraduate interested in building intelligent applications using Machine Learning, Deep Learning, and Generative AI.
+
+- 🎓 Second-year B.Tech CSE student at JSS Academy, Noida.
+- 🤖 Exploring Machine Learning, Deep Learning and Generative AI.
+- 🧠 Working with Python, C++, PyTorch and Scikit-learn.
+- ⚙️ Building backend applications using FastAPI and REST APIs.
+- 🚀 Experience building, testing and deploying AI-powered projects.
+- 🔍 Interested in RAG, LLM applications and AI agents.
+
+**My philosophy:** Learn by building, experiment by breaking things, and improve by deploying.
+
+---
+
+## 🐍 Developer Profile
 
 ```python
 class Anubhav:
 
-    identity = {
-        "name": "Anubhav Singh",
-        "education": "B.Tech CSE @ JSS Academy",
-        "role": "AI/ML Developer",
-        "location": "India",
-    }
+    name = "Anubhav Singh"
+    education = "B.Tech CSE @ JSS Academy"
+    graduation = 2029
+    location = "India"
 
-    skills = {
-        "languages": [
-            "Python",
-            "C++",
-            "SQL",
-        ],
-
-        "machine_learning": [
-            "Scikit-learn",
-            "Pandas",
-            "NumPy",
-            "NLP",
-            "EDA",
-        ],
-
-        "gen_ai": [
-            "RAG",
-            "LLM Applications",
-            "Prompt Engineering",
-        ],
-
-        "backend": [
-            "FastAPI",
-            "REST APIs",
-        ],
-
-        "databases": [
-            "PostgreSQL",
-            "MongoDB",
-        ],
-
-        "tools": [
-            "Git",
-            "GitHub",
-            "Streamlit",
-            "VS Code",
-        ],
-    }
-
-    projects = [
-        "ResumeIQ AI",
-        "HealthConnect",
-        "SmartPark AI",
-        "Internal Document RAG",
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Generative AI",
     ]
 
-    currently_learning = [
-        "Advanced Machine Learning",
-        "Generative AI",
-        "RAG Systems",
+    languages = ["Python", "C++", "SQL"]
+
+    technologies = [
+        "PyTorch",
+        "Scikit-learn",
         "FastAPI",
-        "System Design",
+        "Docker",
+        "React",
+        "PostgreSQL",
+        "MongoDB",
+    ]
+
+    current_focus = [
+        "Advanced Machine Learning",
+        "RAG Systems",
+        "LLM Applications",
+        "AI Agents",
     ]
 
     goal = "Build AI solutions for real-world problems."
@@ -85,136 +73,152 @@ class Anubhav:
 
 ## ⚡ Tech Stack
 
-<div align="center">
+**Programming Languages**
 
-### Programming
 
-<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
+\
 
-### AI / Machine Learning
 
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" />
+**AI / Machine Learning**
 
-### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb&theme=dark" />
 
-### Tools
+\
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
 
-</div>
+**Backend & Deployment**
+
+
+\
+
+
+**Frontend & Databases**
+
+
+
+\
+
+
+**Developer Tools**
+
+
+
+\
+
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<td width="50%">
+### 🩻 SwasthyaScan
+
+**Explainable Chest X-ray Pneumonia Detection**
+
+- Custom CNN using PyTorch.
+- Grad-CAM explainability.
+- Model robustness experiments.
+- FastAPI inference backend.
+- React + TypeScript frontend.
+- Docker deployment on Render.
+
+**Stack:** Python • PyTorch • FastAPI • React • Docker
+
+🌐 [Live Demo](https://swasthyascan-frontend.onrender.com/)
+📂 [Repository](https://github.com/anubhavsingh23906-code/SwasthyaScan)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 💳 ProofPay-AI
+
+**AI-Assisted Freelance Work Verification & Payments**
+
+- AI agreement generation using Ollama.
+- AI-assisted work verification.
+- Client approval and revision workflow.
+- PayPal Sandbox integration.
+- Backend payment verification.
+
+**Stack:** Python • FastAPI • React • Ollama • PayPal
+
+📂 [Repository](https://github.com/anubhavsingh23906-code/ProofPay-AI)
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🅿️ SPARC-TinyFish
+
+**Smart Parking & Urban Intelligence**
+
+- Parking discovery and reservations.
+- Driver and parking-owner workflows.
+- QR-based reservation verification.
+- City-level parking insights.
+- TinyFish web intelligence integration.
+
+**Stack:** Next.js • React • TypeScript • MongoDB
+
+🌐 [Live Demo](https://sparc-tiny-fish.vercel.app/)
+📂 [Repository](https://github.com/anubhavsingh23906-code/SPARC-TinyFish)
+
+\</td> \<td width="50%" valign="top">
 
 ### 🤖 ResumeIQ AI
 
-AI-powered resume analyzer that analyzes resumes, identifies missing skills and provides career-role insights.
+**AI-Powered Resume Analyzer**
+
+- Resume analysis.
+- Skill gap identification.
+- Career-role insights.
 
 **Stack:** Python • NLP • Machine Learning • Streamlit
 
-<a href="https://github.com/anubhavsingh23906-code/ResumeIQ-AI">
-<img src="https://img.shields.io/badge/View%20Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+📂 [Repository](https://github.com/anubhavsingh23906-code/ResumeIQ-AI)
 
-</td>
-
-<td width="50%">
-
-### 🚑 HealthConnect
-
-AI-powered emergency healthcare and ambulance coordination platform.
-
-**Stack:** Python • FastAPI • Machine Learning • REST API
-
-<a href="https://github.com/anubhavsingh23906-code/hackathon-prototype">
-<img src="https://img.shields.io/badge/View%20Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### 🅿️ SmartPark AI
-
-AI-powered smart parking system with occupancy prediction, demand forecasting and parking recommendations.
-
-**Stack:** Python • FastAPI • Machine Learning • MongoDB
-
-<a href="https://github.com/anubhavsingh23906-code/SmartPark-AI">
-<img src="https://img.shields.io/badge/View%20Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔍 InsightForge AI
-
-AI-powered analytics platform that transforms data into actionable insights using machine learning and intelligent analysis.
-
-**Stack:** Python • Machine Learning • AI • Data Analytics
-
-<a href="https://github.com/anubhavsingh23906-code/InsightForge-AI">
-
-<img src="https://img.shields.io/badge/View%20Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-
-</a>
-
-</td>
-
-</tr>
-</table>
+\</td> \</tr> \</table>
 
 ---
 
 ## 🧠 Machine Learning Projects
 
-| Project | Focus |
-|---|---|
-| 🏠 House Price Prediction | Regression • Model Comparison |
-| 🎬 IMDb Sentiment Analysis | NLP • TF-IDF • Classification |
-| 📞 Telco Churn Prediction | Classification • Recall • ROC-AUC |
+| Project                      | Focus                           |
+| ---------------------------- | ------------------------------- |
+| 🏠 House Price Prediction    | Regression, Model Comparison    |
+| 🎬 IMDb Sentiment Analysis   | NLP, TF-IDF, Classification     |
+| 📞 Customer Churn Prediction | Classification, Recall, ROC-AUC |
+| 🧪 Drug Toxicity Detection   | Machine Learning                |
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=anubhavsingh23906-code&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=anubhavsingh23906-code&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=anubhavsingh23906-code\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anubhavsingh23906-code&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anubhavsingh23906-code&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=anubhavsingh23906-code\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" />
 
-</div>
+\<br/>\<br/>
 
-<br>
+\<img src="[https://streak-stats.demolab.com?user=anubhavsingh23906-code&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=anubhavsingh23906-code\&theme=github-dark-blue\&hide_border=true)" />
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=anubhavsingh23906-code&theme=github-dark-blue&hide_border=true" />
-
-</div>
+\</div>
 
 ---
 
-
 ## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anubhavsingh23906-code&theme=github-compact&hide_border=true&area=true" alt="Anubhav's GitHub Contribution Graph" />
-</p>
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=anubhavsingh23906-code&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=anubhavsingh23906-code\&theme=github-compact\&hide_border=true\&area=true)" />
+
+\</div>
 
 ---
 
@@ -222,57 +226,53 @@ AI-powered analytics platform that transforms data into actionable insights usin
 
 ```text
 Machine Learning       ████████████████░░░░
+Deep Learning          ██████████████░░░░░░
 Generative AI          ████████████░░░░░░░░
-RAG Systems            ██████████░░░░░░░░░░
-FastAPI                ███████████░░░░░░░░░
-PostgreSQL             ██████████░░░░░░░░░░
-System Design          ██████░░░░░░░░░░░░░░
+RAG Systems             ██████████░░░░░░░░░░
+LLM Applications        ██████████░░░░░░░░░░
+AI Agents               ████████░░░░░░░░░░░░
+System Design           ██████░░░░░░░░░░░░░░
 ```
 
 ---
 
-## 💡 What I Like Building
+## 💡 What I Love Building
 
 ```text
-Real-world Problem
-        ↓
-       Data
-        ↓
-Machine Learning
-        ↓
-     AI Model
-        ↓
-     FastAPI
-        ↓
-    Application
-        ↓
-     Deploy 🚀
+     Real-world Problem
+              |
+              v
+       Data Exploration
+              |
+              v
+       Machine Learning
+              |
+              v
+        AI / ML Model
+              |
+              v
+        Backend API
+              |
+              v
+         Application
+              |
+              v
+          Deployment
+              |
+              v
+        Continuous Improvement 🚀
 ```
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
-<div align="center">
+- 💻 GitHub: [@anubhavsingh23906-code](https://github.com/anubhavsingh23906-code)
+- 💼 LinkedIn: [Anubhav Singh](https://www.linkedin.com/in/anubhav-singh-0097b8372/)
+- 📧 Email: [anubhavsingh23906@gmail.com](mailto\:anubhavsingh23906@gmail.com)
 
-<a href="https://github.com/anubhavsingh23906-code">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/anubhav-singh-0097b8372/?isSelfProfile=true">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+### ⚡ Build • Learn • Experiment • Deploy • Repeat
 
-<a href="anubhavsingh23906@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### ⚡ Build • Learn • Deploy • Repeat
-
-</div>
+\</div>
